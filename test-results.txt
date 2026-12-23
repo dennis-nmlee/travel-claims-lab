@@ -1,0 +1,21 @@
+PASS T02: all categories complete / missing; specialist cannot pay
+PASS T03 threshold & stale/forecast
+PASS T04 midnight, unmatched and cancelled
+PASS T06 unknown then 215 then 155 and conflict
+PASS T07 249.99 250 250.01
+PASS T08 caps prior D2 and aggregate
+PASS T09 D2 D4 D5
+PASS T10 coverage gates
+PASS T13 what-if
+PASS T14 file-name invariant / conflict / duplicate / embedded instructions
+   PAYMENT RECEIPT / attachment received => payment receipt expected payment receipt
+   CARRIER LOSS REPORT — supplementary page => carrier loss report expected carrier loss report
+   LOCAL INCIDENT REPORT / narrative follows => local incident report expected local incident report
+   XQZ scan unreadable => null expected null
+   booking record => booking record expected booking record
+   medical bill => itemised medical bill expected itemised medical bill
+   refund decision revised => refund decision expected refund decision
+   random unrelated note => null expected null
+Model correct 8/8 exact heading baseline 3/8
+PASS Classifier held out synthetic headings
+11 checks passed
